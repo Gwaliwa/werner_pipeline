@@ -1,0 +1,13 @@
+geopandas
+shapely
+pyproj
+rtree
+rasterio
+rioxarray
+xarray
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+scipy
